@@ -137,7 +137,7 @@ res.addEventListener('click', ()=>{
     [9, 0, 'q']
 ];
 
-
+        document.getElementById("cross").classList = ["Win"];
     } )
 
 })
